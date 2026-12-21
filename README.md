@@ -1,11 +1,15 @@
 <h1 align="center">Hi, I'm Anmol Singh Yadav (@IamLucif3r)</h1>
-<h3 align="center">Platform Security Engineer & Researcher | Cloud-Native Security | Runtime Protection & eBPF Researcher</h3>
+<h3 align="center">AI red-teaming · LLM & agentic-app threat modeling · Cloud & Kubernetes security · eBPF detection engineering.</h3>
 
 ---
 
-I am a Platform Security Engineer with a strong focus on securing cloud-native systems and modern distributed infrastructure. My work combines security engineering, systems programming, and automated security workflows to strengthen platform reliability and resilience.
+I secure AI/LLM systems and cloud-native infrastructure with a strong focus on securing modern distributed infrastructure. My work combines security engineering, systems programming, and automated security workflows to strengthen platform reliability and resilience.
 
-My expertise spans runtime security, Linux kernel instrumentation with eBPF, container isolation strategies, dependency and supply-chain vulnerability analysis, and the design of developer-centric security automation. I specialize in building efficient, scalable solutions that provide visibility, detection, and protection across containerized workloads and multi-tenant environments.
+### 🔭 What I work on
+- **AI / LLM Security** — threat modeling for LLM & agentic applications (prompt injection, tool/agent governance, RAG isolation, data-exfiltration, sandboxing), AI red-teaming, guardrail & identity design.
+- **Cloud & Kubernetes Security** — container-escape remediation at fleet scale, hardening, DevSecOps, GCP-native controls.
+- **Detection & Runtime Security** — eBPF instrumentation, detection engineering, streaming security telemetry.
+- **Vulnerability Intelligence** — SBOM analysis across 1,000+ repos; ~95% alert-noise reduction with graph + LLM validation.
 
 I take a methodical approach to understanding how systems fail, how attackers exploit weaknesses, and how platforms can be engineered to withstand real-world threats.
 
